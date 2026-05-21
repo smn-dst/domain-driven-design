@@ -1,0 +1,18 @@
+# ──────────────────────────────────────────────────────────────────────────────
+# VERSION "SALE" (avant/)
+# Les controllers sont dans src/Controller/, namespace App\Controller.
+# ──────────────────────────────────────────────────────────────────────────────
+# controllers:
+#     resource:
+#         path: ../src/Controller/
+#         namespace: App\Controller
+#     type: attribute
+
+# ──────────────────────────────────────────────────────────────────────────────
+# VERSION DDD — controllers dans Application/
+# ──────────────────────────────────────────────────────────────────────────────
+controllers:
+    resource:
+        path: ../src/Application/Controller/
+        namespace: App\Application\Controller
+    type: attribute
